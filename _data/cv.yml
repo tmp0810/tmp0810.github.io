@@ -7,6 +7,19 @@
       value: Hanoi, Vietnam
     - name: Email
       value: <a href="mailto:truongminhphuc08102005@gmail.com">truongminhphuc08102005@gmail.com</a>
+    - name: Google Scholar
+      value: <a href="https://scholar.google.com/citations?user=BU32fZ4AAAAJ&amp;hl=en">Google Scholar</a>
+    - name: LinkedIn
+      value: <a href="https://www.linkedin.com/in/tmp0810/">LinkedIn</a>
+
+- title: Overview
+  type: list
+  contents:
+    - >-
+      I am an AI Research Resident at Qualcomm AI Research and a final-year student at Hanoi University of Science and Technology (HUST).
+      My previous work explored knowledge distillation for compact and efficient NLP and ML models.
+      My current research focuses on computational statistics and statistical machine learning, particularly optimal transport and sliced optimal transport.
+      I develop methods that exploit mathematical structure to address computational bottlenecks in statistical models and algorithms.
 
 - title: Education
   type: time_table
@@ -16,7 +29,7 @@
       location: Hanoi, Vietnam
       year: Aug 2023 - Present
       description:
-        - "Cumulative GPA: 3.84/4.00"
+        - "Cumulative GPA: 3.84/4.00 (Top 1%)"
 
 - title: Experience
   type: time_table
@@ -26,30 +39,73 @@
       location: Hanoi, Vietnam
       year: Aug 2024 - Present
       description:
-        - "Supervisors: Dr. Ngo Van Linh (HUST) and Dr. Trung Le (Monash University)"
-        - Low-resource methods for NLP, ML, and DL
-        - Six accepted publications and additional work under review
+        - "Supervisors: Dr. Ngo Van Linh (Hanoi University of Science and Technology), Dr. Trung Le (Monash University), and Assoc. Prof. Thien Huu Nguyen (University of Oregon)"
+        - "Research topic: Low-resource methods for NLP and ML"
+        - Three accepted publications at EMNLP and ACL, and two papers under review
     - title: Independent Research Collaborator
       institution: Optimal Transport Research
       location: Remote
       year: Oct 2025 - Present
       description:
-        - "Supervisor: Asst. Prof. Khai Nguyen (Texas A&M University)"
-        - Optimal Transport and Sliced Optimal Transport
-        - One accepted publication at NeurIPS 2026
+        - "Supervisor: Asst. Prof. Khai Nguyen (Texas A&amp;M University)"
+        - "Research topics: Optimal Transport and Sliced Optimal Transport"
+        - One accepted publication at NeurIPS and one paper under review
     - title: AI Research Resident
       institution: Qualcomm AI Research
       location: Hanoi, Vietnam
       year: Aug 2026 - Present
       description:
-        - "Supervisor: Dr. Toan Tran"
-        - Efficient adaptation of foundation models
+        - "Supervisors: Prof. Dinh Phung and Dr. Toan Tran (Qualcomm AI Research)"
+        - "Research topic: Efficient fine-tuning"
+        - One paper under review at ICLR
     - title: Teaching Assistant
       institution: Vingroup Big Data Institute (VinBigData)
       location: Hanoi, Vietnam
       year: Aug 2025 - Oct 2025
       description:
-        - Teaching Assistant for Machine Learning and Generative AI courses
+        - Served as a Teaching Assistant in Machine Learning and Generative AI courses
+
+- title: Selected Publications
+  type: nested_list
+  contents:
+    - title: <a href="https://arxiv.org/abs/2604.15114">Amortized Optimal Transport from Sliced Potentials</a>
+      items:
+        - <b>Minh-Phuc Truong</b>, Khai Nguyen
+        - The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026)
+    - title: '<a href="https://aclanthology.org/2025.emnlp-main.385/">EMO: Embedding Model Distillation via Intra-Model Relation and Optimal Transport Alignments</a>'
+      items:
+        - <b>Minh-Phuc Truong</b><sup>*</sup>, Hai An Vu<sup>*</sup>, Tu Vu<sup>*</sup>, Nguyen Thi Ngoc Diep, Linh Ngo Van, Thien Huu Nguyen, Trung Le
+        - The 2025 Conference on Empirical Methods in Natural Language Processing (EMNLP 2025 Main Conference)
+    - title: '<a href="https://aclanthology.org/2026.emnlp-main.228/">SUGAR: Spectral and Geometry-Aware Alignment for Matryoshka Representation Distillation</a>'
+      items:
+        - Hai An Vu<sup>*</sup>, Phung Huy<sup>*</sup>, <b>Minh-Phuc Truong</b><sup>*</sup>, Linh Ngo Van, Thanh Hong Nguyen, Thanh-Toan Do, Trung Le
+        - The 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026 Main Conference)
+    - title: '<a href="https://arxiv.org/abs/2604.24374">MIPIC: Matryoshka Representation Learning via Self-Distilled Intra-Relational and Progressive Information Chaining</a>'
+      items:
+        - Phung Huy<sup>*</sup>, Hai An Vu<sup>*</sup>, <b>Minh-Phuc Truong</b><sup>*</sup>, Thang Duc Tran, Linh Ngo Van, Thanh Hong Nguyen, Trung Le
+        - Findings of the Association for Computational Linguistics (ACL 2026 Findings)
+        - <small><sup>*</sup> denotes equal contribution.</small>
+
+- title: Selected Preprints
+  type: nested_list
+  contents:
+    - title: Lifted Sliced Optimal Transport for Mixtures of Gaussians
+      items:
+        - <b>Minh-Phuc Truong</b>, Khai Nguyen
+        - Under review; available upon request
+    - title: <a href="https://openreview.net/forum?id=7aR4MBcPBF">Rethinking State-Control Dynamics for Unified and Efficient Transformer Adaptation</a>
+      items:
+        - Duc Anh Nguyen, <b>Minh-Phuc Truong</b>, Truong Nguyen, Dinh Phung, Toan Tran
+        - "Under review at ICLR 2027; reviewer ratings: 3, 3, 2 (4-point scale)"
+    - title: '<a href="https://drive.google.com/file/d/18yni3Fn7XJgxwxXGMS0JrzRD__IDcssd/view?usp=drive_link">MOEMD: Multi-Faceted Distillation via Mixture-of-Experts for Cross-Tokenizer Embedding Models</a>'
+      items:
+        - <b>Minh-Phuc Truong</b><sup>*</sup>, Hai An Vu<sup>*</sup>, Tu Vu, Nguyen Thi Ngoc Diep, Linh Ngo Van, Trung Le
+        - "Under review at AAAI 2027; reviewer ratings: 6, 6, 5, 5 (10-point scale)"
+    - title: '<a href="https://openreview.net/pdf?id=uG20AApJod">OrthoSAM: Orthogonal Perturbations for Sharpness-Aware Minimization</a>'
+      items:
+        - Hoang Tran Vuong<sup>*</sup>, <b>Minh-Phuc Truong</b><sup>*</sup>, Tue Le, Tuan Quang Dam, Son N. Tran, Trung Le
+        - Under review
+        - <small><sup>*</sup> denotes equal contribution.</small>
 
 - title: Awards and Achievements
   type: time_table
@@ -57,26 +113,25 @@
     - title: Odon Vallet Scholarship 2026
       year: "2026"
       description:
-        - Awarded for outstanding research achievement and strong academic potential
-    - title: HUST Academic Scholarship
+        - Awarded to students in Northern Vietnam for outstanding research and academic achievements
+    - title: HUST Academic Excellence Award 2024-2025, 2025-2026
       year: "2026"
       description:
-        - Awarded for excellent academic and conduct results in Semesters 2024.2 and 2025.1
-    - title: HUST Academic Excellence Award 2024-2025
-      year: "2025"
+        - Awarded for outstanding academic performance and conduct in the 2024-2025 and 2025-2026 academic years
+    - title: HUST Academic Scholarship (2 Semesters)
+      year: "2026"
       description:
-        - Awarded for outstanding academic performance and conduct in the 2024-2025 academic year
+        - Awarded to top students with excellent academic and conduct results
 
-- title: Research Expertise
+- title: Languages
   type: list
   contents:
-    - Efficient methods for natural language processing, machine learning, and deep learning
-    - Computational Optimal Transport
+    - "English: Professional working proficiency, IELTS 7.0"
 
 - title: References
   type: list
   contents:
-    - <b>Asst. Prof. Khai Nguyen</b>, Department of Statistics, Texas A&M University
-    - <b>Dr. Ngo Van Linh</b>, Lecturer, Hanoi University of Science and Technology
-    - <b>Dr. Trung Le</b>, Senior Lecturer, Monash University
-    - <b>Dr. Toan Tran</b>, Senior Staff, Qualcomm AI Research
+    - <b><a href="https://khainb.com/">Asst. Prof. Khai Nguyen</a></b>, Assistant Professor, Department of Statistics, Texas A&amp;M University
+    - <b><a href="https://thienhuunguyen.github.io/">Assoc. Prof. Thien Huu Nguyen</a></b>, Associate Professor, Department of Computer Science, University of Oregon
+    - <b><a href="https://users.soict.hust.edu.vn/linhnv/">Dr. Ngo Van Linh</a></b>, Lecturer, Department of Computer Science, Hanoi University of Science and Technology
+    - <b><a href="https://research.monash.edu/en/persons/trung-le">Dr. Trung Le</a></b>, Senior Lecturer, Department of Data Science and AI, Monash University
