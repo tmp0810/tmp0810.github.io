@@ -25,7 +25,7 @@ ninja.data = [{
           },
         },{id: "nav-cv",
           title: "CV",
-          description: "Academic background, research experience, and awards.",
+          description: "Research overview, education, experience, selected publications and preprints, awards, languages, and references.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
