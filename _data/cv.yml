@@ -29,21 +29,13 @@
       location: Hanoi, Vietnam
       year: Aug 2023 - Present
       description:
-        - "Cumulative GPA: 3.84/4.00 (Top 1%)"
+        - "Cumulative GPA: 3.84/4.00"
 
 - title: Experience
   type: time_table
   contents:
-    - title: Research Student
-      institution: The International Research Center for Artificial Intelligence (BK.AI)
-      location: Hanoi, Vietnam
-      year: Aug 2024 - Present
-      description:
-        - "Supervisors: Dr. Ngo Van Linh (Hanoi University of Science and Technology), Dr. Trung Le (Monash University), and Assoc. Prof. Thien Huu Nguyen (University of Oregon)"
-        - "Research topic: Low-resource methods for NLP and ML"
-        - Three accepted publications at EMNLP and ACL, and two papers under review
-    - title: Independent Research Collaborator
-      institution: Optimal Transport Research
+    - title: Research Collaborator
+      institution: Texas A&amp;M University
       location: Remote
       year: Oct 2025 - Present
       description:
@@ -57,7 +49,15 @@
       description:
         - "Supervisors: Prof. Dinh Phung and Dr. Toan Tran (Qualcomm AI Research)"
         - "Research topic: Efficient fine-tuning"
-        - One paper under review at ICLR
+        - One paper under review
+    - title: Research Student
+      institution: The International Research Center for Artificial Intelligence (BK.AI)
+      location: Hanoi, Vietnam
+      year: Aug 2024 - Present
+      description:
+        - "Supervisors: Dr. Ngo Van Linh (Hanoi University of Science and Technology), Dr. Trung Le (Monash University), Assoc. Prof. Thien Huu Nguyen (University of Oregon), and Assoc. Prof. Thanh Hong Nguyen (University of Oregon)"
+        - "Research topic: Low-resource methods for NLP and ML"
+        - Three accepted publications at EMNLP and ACL, and two papers under review
     - title: Teaching Assistant
       institution: Vingroup Big Data Institute (VinBigData)
       location: Hanoi, Vietnam
@@ -95,12 +95,12 @@
         - Under review; available upon request
     - title: <a href="https://openreview.net/forum?id=7aR4MBcPBF">Rethinking State-Control Dynamics for Unified and Efficient Transformer Adaptation</a>
       items:
-        - Duc Anh Nguyen, <b>Minh-Phuc Truong</b>, Truong Nguyen, Dinh Phung, Toan Tran
-        - "Under review at ICLR 2027; reviewer ratings: 3, 3, 2 (4-point scale)"
-    - title: '<a href="https://drive.google.com/file/d/18yni3Fn7XJgxwxXGMS0JrzRD__IDcssd/view?usp=drive_link">MOEMD: Multi-Faceted Distillation via Mixture-of-Experts for Cross-Tokenizer Embedding Models</a>'
+        - Duc Anh Nguyen<sup>*</sup>, <b>Minh-Phuc Truong</b><sup>*</sup>, Truong Nguyen, Dinh Phung, Toan Tran
+        - Under review
+    - title: '<a href="https://drive.google.com/file/d/1BpPvouZuydRBAxF00N79ebx25Opi5wEu/view?usp=drive_link">MOEMD: Multi-Faceted Distillation via Mixture-of-Experts for Cross-Tokenizer Embedding Models</a>'
       items:
         - <b>Minh-Phuc Truong</b><sup>*</sup>, Hai An Vu<sup>*</sup>, Tu Vu, Nguyen Thi Ngoc Diep, Linh Ngo Van, Trung Le
-        - "Under review at AAAI 2027; reviewer ratings: 6, 6, 5, 5 (10-point scale)"
+        - Under review
     - title: '<a href="https://openreview.net/pdf?id=uG20AApJod">OrthoSAM: Orthogonal Perturbations for Sharpness-Aware Minimization</a>'
       items:
         - Hoang Tran Vuong<sup>*</sup>, <b>Minh-Phuc Truong</b><sup>*</sup>, Tue Le, Tuan Quang Dam, Son N. Tran, Trung Le
@@ -133,5 +133,6 @@
   contents:
     - <b><a href="https://khainb.com/">Asst. Prof. Khai Nguyen</a></b>, Assistant Professor, Department of Statistics, Texas A&amp;M University
     - <b><a href="https://thienhuunguyen.github.io/">Assoc. Prof. Thien Huu Nguyen</a></b>, Associate Professor, Department of Computer Science, University of Oregon
+    - <b><a href="https://research.monash.edu/en/persons/trung-le">Dr. Trung Le</a></b>, Senior Lecturer (U.S. Associate Professor equivalent), Department of Data Science and AI, Monash University
+    - <b><a href="https://ix.cs.uoregon.edu/~thanhhng/">Assoc. Prof. Thanh Hong Nguyen</a></b>, Associate Professor (U.S. Associate Professor equivalent), Department of Computer Science, University of Oregon
     - <b><a href="https://users.soict.hust.edu.vn/linhnv/">Dr. Ngo Van Linh</a></b>, Lecturer, Department of Computer Science, Hanoi University of Science and Technology
-    - <b><a href="https://research.monash.edu/en/persons/trung-le">Dr. Trung Le</a></b>, Senior Lecturer, Department of Data Science and AI, Monash University
