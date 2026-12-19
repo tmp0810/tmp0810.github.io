@@ -15,7 +15,9 @@ nav_order: 2
 
 <div class="publications">
 
-{% bibliography --query @*[published=true]* %}
+<h2>Accepted</h2>
+
+{% bibliography --group_by none --query @*[published=true]* %}
 
 <h2>Preprints</h2>
 
