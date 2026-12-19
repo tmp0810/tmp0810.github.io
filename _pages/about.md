@@ -10,6 +10,7 @@ profile:
 
 news: true
 selected_papers: true
+selected_preprints: true
 social: true
 ---
 
